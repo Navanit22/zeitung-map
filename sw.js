@@ -1,5 +1,5 @@
 // Keeps the whole app on the phone. With internet it looks for a newer plan first, without it the stored copy opens.
-const STORE = 'zeitung-1d02ab3671', FILES = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const STORE = 'zeitung-82d0303366', FILES = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 addEventListener('install', e => e.waitUntil(caches.open(STORE).then(c => c.addAll(FILES.map(f => new Request(f, {cache: 'reload'})))).then(() => skipWaiting())));
 addEventListener('activate', e => e.waitUntil(caches.keys()
